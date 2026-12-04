@@ -1,0 +1,52 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# bun
+.bun/
+
+# build
+dist/
+build/
+out/
+.next/
+.nuxt/
+.output/
+.turbo/
+.vite/
+.cache/
+*.tsbuildinfo
+
+# env
+.env
+.env.*
+!.env.example
+
+# test / coverage
+coverage/
+.nyc_output/
+*.lcov
+
+# logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+bun-debug.log*
+
+# os
+.DS_Store
+Thumbs.db
+
+# editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# misc
+.eslintcache
+*.local
